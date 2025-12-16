@@ -1,0 +1,5 @@
+[
+  {"ruleId":"HIGH_VELOCITY","riskPoints":20,"enabled":true},
+  {"ruleId":"AMOUNT_SPIKE","riskPoints":25,"enabled":true},
+  {"ruleId":"BLACKLISTED_UPI","riskPoints":50,"enabled":true}
+]
